@@ -270,3 +270,17 @@
   .points__list li::before{font-size:10.5px;letter-spacing:.16em;padding-bottom:6px;min-width:70px}
   .points__list b{font-size:15.5px}
 }
+
+/* ---------- FV スマホ：モデルを画面いっぱいに（12/11修正） ---------- */
+@media (max-width:768px){
+     .fv3__photo{aspect-ratio:auto;height:min(152vw,calc(100svh - var(--header-h) - 40px));min-height:480px;overflow:hidden}
+     .fv3__photo img{object-position:50% 0%;transform:scale(1.26);transform-origin:50% 8%}
+     .fv3__photo::after{background:linear-gradient(180deg,rgba(251,248,243,0) 78%,var(--ivory) 100%)}
+     .fv3__body{position:static;margin-top:0;padding-top:14px}
+     .fv3__catch{position:absolute;z-index:3;right:14px;top:calc(var(--header-h) + 44px);writing-mode:vertical-rl;font-size:clamp(28px,8.4vw,34px);line-height:1.5;letter-spacing:.14em;text-shadow:0 0 6px #fff,0 0 14px #fff,0 0 22px rgba(255,255,255,.9)}
+     .fv3__catch br{display:block}
+     .fv3__catch em{font-size:1.28em}
+     .fv3__event{margin-top:0;padding-top:0;border-top:0}
+     .fv3__badges{right:auto;left:10px;top:calc(var(--header-h) + 20px + min(152vw,calc(100svh - var(--header-h) - 40px)) - 150px);flex-direction:row;align-items:flex-end}
+     .fv3__badge--coupon{margin:0 0 -6px -14px}
+}
