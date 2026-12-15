@@ -213,9 +213,9 @@
     line: {
       color: 'var(--line)',
       icon: '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>',
-      title: 'LINEで予約・相談',
+      title: 'LINEで日時相談',
       big: '',
-      text: '公開時は、むらかみ写真スタジオ公式LINEの友だち追加画面が開きます。友だち追加後、トークで日時やプランを送るだけで予約・相談ができます（24時間受付・返信は営業時間内）。',
+      text: '公開時は、むらかみ写真スタジオ公式LINEの友だち追加画面が開きます。友だち追加後、トークで日時やプランの相談ができます（24時間受付・返信は営業時間内）。',
       demo: 'これは確認用のダミー動作です。実際のLINE画面は開かず、データの送信も行っていません。'
     },
     tel: {
@@ -237,9 +237,9 @@
     sent: {
       color: 'var(--enji)',
       icon: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>',
-      title: '来場予約を受け付けました（確認用）',
+      title: '仮予約を受け付けました（確認用）',
       big: '',
-      text: '公開時は、この内容がスタジオに届き、確認のご連絡をもってご予約確定となります。',
+      text: '公開時は、この内容がスタジオに届きます。まだ確定ではなく、撮影の予定を確認のうえ、折り返しのお電話でご予約確定となります。',
       demo: 'これは確認用のダミー動作です。入力内容はどこにも送信・保存していません。'
     }
   };
@@ -307,7 +307,12 @@
       }
       var d = $('input[name="date"]:checked', rform).value;
       var t = $('input[name="time"]:checked', rform);
-      CONTENT.sent.big = d + (t ? '　' + t.value : '');
+      var big = '第1希望 ' + d + (t ? '　' + t.value : '');
+      ['2', '3'].forEach(function (k) {
+        var dk = $('select[name="date' + k + '"]', rform).value, tk = $('select[name="time' + k + '"]', rform).value;
+        if (dk) big += '\n第' + k + '希望 ' + dk + (tk ? '　' + tk : '');
+      });
+      CONTENT.sent.big = big;
       openModal('sent', rform.getAttribute('data-event'));
       rform.reset();
     });

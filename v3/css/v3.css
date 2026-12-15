@@ -284,3 +284,11 @@
      .fv3__badges{right:auto;left:10px;top:calc(var(--header-h) + 20px + min(152vw,calc(100svh - var(--header-h) - 40px)) - 150px);flex-direction:row;align-items:flex-end}
      .fv3__badge--coupon{margin:0 0 -6px -14px}
 }
+
+/* ---------- 2026/12/15 先方返信の反映 ---------- */
+.plan3__icon{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#F4F1EC;color:var(--enji)}
+.rform__hint{font-size:12.5px;line-height:1.7;color:var(--ink-soft);margin:8px 0 0}
+.rform__alt{display:grid;grid-template-columns:64px minmax(0,1.5fr) minmax(0,1fr);gap:8px;align-items:center;font-size:13.5px;margin-bottom:8px}
+.rform__alt select{width:100%;min-height:48px;font:inherit;font-size:16px;border:1px solid var(--rule);border-radius:10px;padding:8px 10px;background:var(--ivory);color:var(--ink)}
+.rform__alt select:focus{outline:3px solid rgba(26,111,209,.35);border-color:#1A6FD1}
+.modal__big{white-space:pre-line}
