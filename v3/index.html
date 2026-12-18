@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/lp.css">
-<link rel="stylesheet" href="css/v3.css?v=20261215"><!-- v3 の修正はこのファイルにまとめています -->
+<link rel="stylesheet" href="css/v3.css?v=20261218"><!-- v3 の修正はこのファイルにまとめています -->
 <link rel="preload" as="image" href="images/naru/NARU5349.jpg">
 <!-- 構造化データ：店舗情報・展示会日程（Googleにページ内容を伝えるため） -->
 <script type="application/ld+json">
@@ -213,24 +213,124 @@
 <!-- 5. 衣裳ギャラリー -->
 <section class="section section--paper" id="collection" aria-labelledby="collection-title">
   <div class="container">
-    <div class="heading reveal"><span class="heading__en">Collection</span><h2 class="heading__ja" id="collection-title">衣裳ギャラリー</h2><p class="heading__lead">古典柄からくすみカラーまで。矢印またはスワイプで1枚ずつご覧いただけます。タップで拡大します。</p></div>
-    <div class="slider reveal">
-      <div class="slider__track" tabindex="0" aria-label="振袖の一覧（横にスクロール）">
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-01.jpg" alt="振袖の衣裳見本 1" loading="lazy"></button>
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-02.jpg" alt="振袖の衣裳見本 2" loading="lazy"></button>
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-03.jpg" alt="振袖の衣裳見本 3" loading="lazy"></button>
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-04.jpg" alt="振袖の衣裳見本 4" loading="lazy"></button>
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-05.jpg" alt="振袖の衣裳見本 5" loading="lazy"></button>
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-06.jpg" alt="振袖の衣裳見本 6" loading="lazy"></button>
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-07.jpg" alt="振袖の衣裳見本 7" loading="lazy"></button>
-        <button class="slider__item" type="button" data-lightbox="c"><img src="images/costume-08.jpg" alt="振袖の衣裳見本 8" loading="lazy"></button>
+    <div class="heading reveal"><span class="heading__en">Collection</span><h2 class="heading__ja" id="collection-title">衣裳ギャラリー</h2><p class="heading__lead">古典柄からくすみカラーまで。お好みの色で絞り込めます。写真をタップすると拡大します。</p></div>
+    <div class="costume" data-step="12">
+      <div class="tabs costume__tabs" role="group" aria-label="色で絞り込む">
+        <button class="tab costume__tab" type="button" data-color="all" aria-pressed="true">すべて<small>99</small></button>
+        <button class="tab costume__tab" type="button" data-color="red" aria-pressed="false"><i style="background:#B3202C" aria-hidden="true"></i>赤・エンジ<small>19</small></button>
+        <button class="tab costume__tab" type="button" data-color="pink" aria-pressed="false"><i style="background:#EE9DB8" aria-hidden="true"></i>ピンク<small>7</small></button>
+        <button class="tab costume__tab" type="button" data-color="white" aria-pressed="false"><i style="background:#FBF3E2" aria-hidden="true"></i>白・クリーム<small>24</small></button>
+        <button class="tab costume__tab" type="button" data-color="black" aria-pressed="false"><i style="background:#1D2238" aria-hidden="true"></i>黒・紺<small>21</small></button>
+        <button class="tab costume__tab" type="button" data-color="blue" aria-pressed="false"><i style="background:#3B8DB8" aria-hidden="true"></i>青・水色<small>8</small></button>
+        <button class="tab costume__tab" type="button" data-color="green" aria-pressed="false"><i style="background:#2F7A4B" aria-hidden="true"></i>緑<small>14</small></button>
+        <button class="tab costume__tab" type="button" data-color="yellow" aria-pressed="false"><i style="background:#F2B632" aria-hidden="true"></i>黄・オレンジ<small>3</small></button>
+        <button class="tab costume__tab" type="button" data-color="purple" aria-pressed="false"><i style="background:#6B3F63" aria-hidden="true"></i>紫・茶<small>7</small></button>
       </div>
-      <div class="slider__btns">
-        <button class="slider__btn" type="button" data-slide="prev" aria-label="前の振袖"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-        <button class="slider__btn" type="button" data-slide="next" aria-label="次の振袖"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      <div class="costume__grid">
+        <button class="costume__item" type="button" data-lightbox="c" data-color="pink"><img src="images/costume-01.jpg" alt="振袖の衣裳見本 1" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="purple"><img src="images/costume-02.jpg" alt="振袖の衣裳見本 2" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="blue"><img src="images/costume-03.jpg" alt="振袖の衣裳見本 3" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="yellow"><img src="images/costume-04.jpg" alt="振袖の衣裳見本 4" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-05.jpg" alt="振袖の衣裳見本 5" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-06.jpg" alt="振袖の衣裳見本 6" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-07.jpg" alt="振袖の衣裳見本 7" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-08.jpg" alt="振袖の衣裳見本 8" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="blue"><img src="images/costume-09.jpg" alt="振袖の衣裳見本 9" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="pink"><img src="images/costume-10.jpg" alt="振袖の衣裳見本 10" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-11.jpg" alt="振袖の衣裳見本 11" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-12.jpg" alt="振袖の衣裳見本 12" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="pink"><img src="images/costume-13.jpg" alt="振袖の衣裳見本 13" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-14.jpg" alt="振袖の衣裳見本 14" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-15.jpg" alt="振袖の衣裳見本 15" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-16.jpg" alt="振袖の衣裳見本 16" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-17.jpg" alt="振袖の衣裳見本 17" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-18.jpg" alt="振袖の衣裳見本 18" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-19.jpg" alt="振袖の衣裳見本 19" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-20.jpg" alt="振袖の衣裳見本 20" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-21.jpg" alt="振袖の衣裳見本 21" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-22.jpg" alt="振袖の衣裳見本 22" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-23.jpg" alt="振袖の衣裳見本 23" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-24.jpg" alt="振袖の衣裳見本 24" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="purple"><img src="images/costume-25.jpg" alt="振袖の衣裳見本 25" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-26.jpg" alt="振袖の衣裳見本 26" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="pink"><img src="images/costume-27.jpg" alt="振袖の衣裳見本 27" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-28.jpg" alt="振袖の衣裳見本 28" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-29.jpg" alt="振袖の衣裳見本 29" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-30.jpg" alt="振袖の衣裳見本 30" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-31.jpg" alt="振袖の衣裳見本 31" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="purple"><img src="images/costume-32.jpg" alt="振袖の衣裳見本 32" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="yellow"><img src="images/costume-33.jpg" alt="振袖の衣裳見本 33" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-34.jpg" alt="振袖の衣裳見本 34" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="purple"><img src="images/costume-35.jpg" alt="振袖の衣裳見本 35" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-36.jpg" alt="振袖の衣裳見本 36" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="blue"><img src="images/costume-37.jpg" alt="振袖の衣裳見本 37" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-38.jpg" alt="振袖の衣裳見本 38" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-39.jpg" alt="振袖の衣裳見本 39" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-40.jpg" alt="振袖の衣裳見本 40" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-41.jpg" alt="振袖の衣裳見本 41" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="blue"><img src="images/costume-42.jpg" alt="振袖の衣裳見本 42" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-43.jpg" alt="振袖の衣裳見本 43" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-44.jpg" alt="振袖の衣裳見本 44" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="pink"><img src="images/costume-45.jpg" alt="振袖の衣裳見本 45" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-46.jpg" alt="振袖の衣裳見本 46" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-47.jpg" alt="振袖の衣裳見本 47" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-48.jpg" alt="振袖の衣裳見本 48" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-49.jpg" alt="振袖の衣裳見本 49" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-50.jpg" alt="振袖の衣裳見本 50" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-51.jpg" alt="振袖の衣裳見本 51" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-52.jpg" alt="振袖の衣裳見本 52" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-53.jpg" alt="振袖の衣裳見本 53" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-54.jpg" alt="振袖の衣裳見本 54" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black blue"><img src="images/costume-55.jpg" alt="振袖の衣裳見本 55" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-56.jpg" alt="振袖の衣裳見本 56" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="blue"><img src="images/costume-57.jpg" alt="振袖の衣裳見本 57" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-58.jpg" alt="振袖の衣裳見本 58" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-59.jpg" alt="振袖の衣裳見本 59" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-60.jpg" alt="振袖の衣裳見本 60" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-61.jpg" alt="振袖の衣裳見本 61" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-62.jpg" alt="振袖の衣裳見本 62" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-63.jpg" alt="振袖の衣裳見本 63" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="yellow"><img src="images/costume-64.jpg" alt="振袖の衣裳見本 64" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-65.jpg" alt="振袖の衣裳見本 65" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-66.jpg" alt="振袖の衣裳見本 66" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-67.jpg" alt="振袖の衣裳見本 67" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-68.jpg" alt="振袖の衣裳見本 68" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-69.jpg" alt="振袖の衣裳見本 69" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black blue"><img src="images/costume-70.jpg" alt="振袖の衣裳見本 70" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="purple"><img src="images/costume-71.jpg" alt="振袖の衣裳見本 71" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-72.jpg" alt="振袖の衣裳見本 72" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-73.jpg" alt="振袖の衣裳見本 73" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-74.jpg" alt="振袖の衣裳見本 74" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-75.jpg" alt="振袖の衣裳見本 75" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-76.jpg" alt="振袖の衣裳見本 76" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="blue"><img src="images/costume-77.jpg" alt="振袖の衣裳見本 77" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-78.jpg" alt="振袖の衣裳見本 78" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="pink purple"><img src="images/costume-79.jpg" alt="振袖の衣裳見本 79" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="pink"><img src="images/costume-80.jpg" alt="振袖の衣裳見本 80" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-81.jpg" alt="振袖の衣裳見本 81" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-82.jpg" alt="振袖の衣裳見本 82" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-83.jpg" alt="振袖の衣裳見本 83" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-84.jpg" alt="振袖の衣裳見本 84" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-85.jpg" alt="振袖の衣裳見本 85" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-86.jpg" alt="振袖の衣裳見本 86" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-87.jpg" alt="振袖の衣裳見本 87" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="green"><img src="images/costume-88.jpg" alt="振袖の衣裳見本 88" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-89.jpg" alt="振袖の衣裳見本 89" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red purple"><img src="images/costume-90.jpg" alt="振袖の衣裳見本 90" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-91.jpg" alt="振袖の衣裳見本 91" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-92.jpg" alt="振袖の衣裳見本 92" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-93.jpg" alt="振袖の衣裳見本 93" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-94.jpg" alt="振袖の衣裳見本 94" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-95.jpg" alt="振袖の衣裳見本 95" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-96.jpg" alt="振袖の衣裳見本 96" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="white"><img src="images/costume-97.jpg" alt="振袖の衣裳見本 97" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="red"><img src="images/costume-98.jpg" alt="振袖の衣裳見本 98" width="630" height="900" loading="lazy"></button>
+        <button class="costume__item" type="button" data-lightbox="c" data-color="black"><img src="images/costume-99.jpg" alt="振袖の衣裳見本 99" width="630" height="900" loading="lazy"></button>
       </div>
+      <p class="costume__count" aria-live="polite"></p>
+      <div class="costume__more"><button class="btn btn--tel" type="button" data-costume-more hidden>もっと見る</button></div>
     </div>
-    <p style="text-align:center;font-size:12px;color:var(--ink-soft);margin:8px 0 22px">掲載はごく一部です。展示会で実物をご覧ください。</p>
+    <p style="text-align:center;font-size:12px;color:var(--ink-soft);margin:8px 0 22px">展示会では実物をご覧いただけます。</p>
     <div style="text-align:center" class="reveal"><a class="btn btn--ghost" href="https://studio-murakami.com/service/age/">衣裳一覧をすべて見る <span class="arrow" aria-hidden="true">→</span></a></div>
   </div>
 </section>
@@ -611,6 +711,6 @@
   </div>
 </div>
 
-<script src="js/script.js?v=20261215"></script>
+<script src="js/script.js?v=20261218"></script>
 </body>
 </html>

@@ -194,6 +194,40 @@
     if (n) n.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: reduceMotion ? 'auto' : 'smooth' }); });
   });
 
+  /* ---------- 衣裳ギャラリー（色の絞り込み＋もっと見る） ---------- */
+  $$('.costume').forEach(function (box) {
+    var items = $$('.costume__item', box), tabs = $$('.costume__tab', box);
+    var count = $('.costume__count', box), more = $('[data-costume-more]', box);
+    var step = Number(box.getAttribute('data-step')) || 12, color = 'all', limit = step;
+    // is-hidden = 色が違う／is-later = まだ出していない（拡大表示では続けて見られる）
+    var draw = function () {
+      var hit = items.filter(function (it) {
+        var ok = color === 'all' || it.getAttribute('data-color').split(' ').indexOf(color) > -1;
+        it.classList.toggle('is-hidden', !ok);
+        return ok;
+      });
+      hit.forEach(function (it, i) { it.classList.toggle('is-later', i >= limit); });
+      count.textContent = hit.length + '点中 ' + Math.min(limit, hit.length) + '点を表示';
+      more.hidden = hit.length <= limit;
+      return hit;
+    };
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        color = tab.getAttribute('data-color');
+        limit = step;
+        tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t === tab)); });
+        draw();
+      });
+    });
+    more.addEventListener('click', function () {
+      var from = limit;
+      limit += step;
+      var hit = draw();
+      if (more.hidden && hit[from]) hit[from].focus({ preventScroll: true });
+    });
+    draw();
+  });
+
   /* ---------- FAQ アコーディオン ---------- */
   $$('.faq__q').forEach(function (q) {
     q.addEventListener('click', function () {
